@@ -6,6 +6,14 @@
         <description>Most recent changes for gOS.</description>
         <language>en</language>
         <item>
+            <title>1.1.39</title>
+            <pubDate>Mon, 09 Nov 2026 16:00:09 +0100</pubDate>
+            <sparkle:version>4641</sparkle:version>
+            <sparkle:shortVersionString>1.1.39</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/gosdotcomputer/downloadgos/releases/download/v1.1.39/gOS-v1.1.39.dmg" length="216546105" type="application/octet-stream" sparkle:edSignature="vepVwPbDeMk0b0Fu/XFk2dylOxSJkdDhdX9yhiP4CNFA+Svteg9A859ljyCK4hPjMNm8O0rxfo2uyb00F6cfCw=="/>
+        </item>
+        <item>
             <title>1.1.38</title>
             <pubDate>Thu, 11 Jun 2026 22:03:48 +0200</pubDate>
             <sparkle:version>2798</sparkle:version>
